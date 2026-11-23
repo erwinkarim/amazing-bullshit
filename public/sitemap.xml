@@ -2,63 +2,100 @@
     xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
     xmlns:xhtml="http://www.w3.org/1999/xhtml"
     ><url>
-            <loc>http://localhost:1314/posts/</loc><lastmod>2026-10-16T10:48:58&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
-            <loc>http://localhost:1314/</loc><lastmod>2026-10-16T10:48:58&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
-            <loc>http://localhost:1314/54-tuesdays-eggs/</loc><lastmod>2026-10-16T10:48:58&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
-            <loc>http://localhost:1314/categories/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/multiverse/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/teleportation/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/53-infinite-trap/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/categories/time-travel/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/time-travel/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/trapped/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/categories/dreaming/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/dreaming/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/fast-life/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/52-twenty-years-in-four-minutes/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/virtual-reality/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
-            <loc>http://localhost:1314/tags/architecture/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/categories/found-from-the-future/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/tags/found-from-the-future/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/tags/review/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/51-tower-where-600-souls-moved-as-one/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/50-family-portrait/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/tags/first-contact/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/categories/origin-story/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/tags/origin-story/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/tags/rediscover/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/categories/space/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/tags/space-exploration/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/49-camp-ramesses/</loc><lastmod>2026-09-28T10:38:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
-            <loc>http://localhost:1314/tags/banking/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
-            <loc>http://localhost:1314/tags/gold/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
-            <loc>http://localhost:1314/tags/heist/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
-            <loc>http://localhost:1314/tags/knights-templar/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
-            <loc>http://localhost:1314/48-templar-heist/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
-            <loc>http://localhost:1314/47-subject-207/</loc><lastmod>2026-09-21T18:00:10&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
-            <loc>http://localhost:1314/tags/vampire/</loc><lastmod>2026-09-21T18:00:10&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
-            <loc>http://localhost:1314/tags/free-will-vs-predestination/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/god-vs-man/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/judgement/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/categories/judgement-day/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/test-of-logic/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/46-the-defence/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/categories/dopplegangger/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/dopplegangger/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/internet/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/45-reply-all/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/world-is-smaller/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/44-farmer-s-burden/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/free-will/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/humans-folly/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/meeting-the-devil/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/categories/the-real-enemy-is-us/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/the-real-enemy-is-us/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/43-field-data/</loc><lastmod>2026-09-14T10:56:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/categories/free-apps/</loc><lastmod>2026-09-14T10:56:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/free-apps/</loc><lastmod>2026-09-14T10:56:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
-            <loc>http://localhost:1314/tags/you-are-the-product/</loc><lastmod>2026-09-14T10:56:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/categories/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/tags/fish-out-of-the-bowl/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/60-from-dust-to-core/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/tags/from-rags-to-riches/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/tags/galactic-empire/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/tags/genius-felt-dumb/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/categories/life-in-the-galactic-empire/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/posts/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/tags/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/</loc><lastmod>2026-11-19T09:46:56&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1314/categories/alien-anthropology/</loc><lastmod>2026-11-07T08:59:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1314/tags/alien-observation/</loc><lastmod>2026-11-07T08:59:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1314/tags/alien-visitation/</loc><lastmod>2026-11-07T08:59:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1314/tags/anthropology/</loc><lastmod>2026-11-07T08:59:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1314/tags/atomic-bombing/</loc><lastmod>2026-11-07T08:59:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1314/58-observatory-chronicles-sol-3/</loc><lastmod>2026-11-07T08:59:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1314/categories/ai-governance/</loc><lastmod>2026-10-25T11:54:19&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1314/tags/ai-governance/</loc><lastmod>2026-10-25T11:54:19&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1314/tags/human-factor/</loc><lastmod>2026-10-25T11:54:19&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1314/categories/political-thriller/</loc><lastmod>2026-10-25T11:54:19&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1314/tags/politics/</loc><lastmod>2026-10-25T11:54:19&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1314/57-letter-of-the-law/</loc><lastmod>2026-10-25T11:54:19&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1314/categories/thriller/</loc><lastmod>2026-10-25T11:54:19&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1314/tags/thriller/</loc><lastmod>2026-10-25T11:54:19&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1314/tags/delta-force/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/categories/found/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/found-item/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/categories/fountain-of-youth/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/fountain-of-youth/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/gilgamesh/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/categories/immortality/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/immortality/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/56-echoes-below/</loc><lastmod>2026-10-23T11:36:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/categories/aliens/</loc><lastmod>2026-10-20T11:43:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/horror/</loc><lastmod>2026-10-20T11:43:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/categories/promised-land/</loc><lastmod>2026-10-20T11:43:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/promised-land/</loc><lastmod>2026-10-20T11:43:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/reaction/</loc><lastmod>2026-10-20T11:43:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/space-jew/</loc><lastmod>2026-10-20T11:43:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/tags/the-return/</loc><lastmod>2026-10-20T11:43:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/55-vaelari-ultimatum/</loc><lastmod>2026-10-20T11:43:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1314/54-tuesdays-eggs/</loc><lastmod>2026-10-16T10:48:58&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/multiverse/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/teleportation/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/53-infinite-trap/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/time-travel/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/time-travel/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/trapped/</loc><lastmod>2026-10-10T17:12:47&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/dreaming/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/dreaming/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/fast-life/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/52-twenty-years-in-four-minutes/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/virtual-reality/</loc><lastmod>2026-10-06T10:25:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/architecture/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/found-from-the-future/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/found-from-the-future/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/review/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/51-tower-where-600-souls-moved-as-one/</loc><lastmod>2026-09-30T10:24:46&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/50-family-portrait/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/first-contact/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/origin-story/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/origin-story/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/rediscover/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/space/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/space-exploration/</loc><lastmod>2026-09-29T09:23:52&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/49-camp-ramesses/</loc><lastmod>2026-09-28T10:38:54&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/banking/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/gold/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/heist/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/knights-templar/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/48-templar-heist/</loc><lastmod>2026-09-24T16:11:21&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/47-subject-207/</loc><lastmod>2026-09-21T18:00:10&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/vampire/</loc><lastmod>2026-09-21T18:00:10&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/free-will-vs-predestination/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/god-vs-man/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/judgement/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/judgement-day/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/test-of-logic/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/46-the-defence/</loc><lastmod>2026-09-20T11:16:14&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/dopplegangger/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/dopplegangger/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/internet/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/45-reply-all/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/world-is-smaller/</loc><lastmod>2026-09-19T11:44:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/44-farmer-s-burden/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/free-will/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/humans-folly/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/meeting-the-devil/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/the-real-enemy-is-us/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/the-real-enemy-is-us/</loc><lastmod>2026-09-17T09:39:05&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/43-field-data/</loc><lastmod>2026-09-14T10:56:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/categories/free-apps/</loc><lastmod>2026-09-14T10:56:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/free-apps/</loc><lastmod>2026-09-14T10:56:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1314/tags/you-are-the-product/</loc><lastmod>2026-09-14T10:56:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/42-cost-of-infinite-power/</loc><lastmod>2026-09-13T11:28:30&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/categories/war-journal/</loc><lastmod>2026-09-13T11:28:30&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/warfare/</loc><lastmod>2026-09-13T11:28:30&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
@@ -84,8 +121,6 @@
             <loc>http://localhost:1314/37-we-have-a-situation/</loc><lastmod>2026-08-29T17:09:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/wrong-place-wrong-time/</loc><lastmod>2026-08-29T17:09:57&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/ai/</loc><lastmod>2026-08-28T11:20:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1314/categories/ai-governance/</loc><lastmod>2026-08-28T11:20:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1314/tags/ai-governance/</loc><lastmod>2026-08-28T11:20:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/data-cloud/</loc><lastmod>2026-08-28T11:20:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/36-the-blessing/</loc><lastmod>2026-08-28T11:20:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/categories/who-is-god-anyway/</loc><lastmod>2026-08-28T11:20:23&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
@@ -99,15 +134,12 @@
             <loc>http://localhost:1314/tags/what-if/</loc><lastmod>2026-08-24T10:50:35&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/cloning/</loc><lastmod>2026-08-23T10:23:49&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/categories/horror/</loc><lastmod>2026-08-23T10:23:49&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1314/tags/horror/</loc><lastmod>2026-08-23T10:23:49&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/33-the-duplicate/</loc><lastmod>2026-08-23T10:23:49&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1314/tags/thriller/</loc><lastmod>2026-08-23T10:23:49&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/interactive-puzzle/</loc><lastmod>2026-08-21T11:37:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/murder/</loc><lastmod>2026-08-21T11:37:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/categories/murder-mystery/</loc><lastmod>2026-08-21T11:37:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/mystery/</loc><lastmod>2026-08-21T11:37:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/32-ashworth-manor-murder/</loc><lastmod>2026-08-21T11:37:36&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1314/tags/galactic-empire/</loc><lastmod>2026-08-21T06:37:49&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/31-galactic-hegemony/</loc><lastmod>2026-08-21T06:37:49&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/tags/robot-law/</loc><lastmod>2026-08-19T08:18:26&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/30-efficiency-paradox/</loc><lastmod>2026-08-19T08:18:26&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
@@ -163,7 +195,6 @@
             <loc>http://localhost:1314/tags/americana/</loc><lastmod>2026-07-26T21:54:12&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/12-the-crown-s-horizon/</loc><lastmod>2026-07-26T21:54:12&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/11-red-eagle-of-leipzig/</loc><lastmod>2026-07-25T13:26:43&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1314/tags/found-item/</loc><lastmod>2026-07-25T09:58:25&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/categories/mystery/</loc><lastmod>2026-07-25T09:58:25&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/10-30-second-polaroid/</loc><lastmod>2026-07-25T09:58:25&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1314/09-the-console/</loc><lastmod>2026-07-23T17:58:59&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
