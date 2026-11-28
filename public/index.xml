@@ -4,9 +4,21 @@
         <link>http://localhost:1314/</link>
         <description>2 minutes of bullshit. 2 minutes of your life wasted. 1 new content everyday.</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>techjourneyman@gmail.com (techjourneyman)</managingEditor>
-            <webMaster>techjourneyman@gmail.com (techjourneyman)</webMaster><copyright>erwinkarim. 2026</copyright><lastBuildDate>Mon, 23 Nov 2026 09:50:24 &#43;0800</lastBuildDate>
+            <webMaster>techjourneyman@gmail.com (techjourneyman)</webMaster><copyright>erwinkarim. 2026</copyright><lastBuildDate>Sat, 28 Nov 2026 08:59:02 &#43;0800</lastBuildDate>
             <atom:link href="http://localhost:1314/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>The Weight of Sand</title>
+    <link>http://localhost:1314/62-weight-of-sand/</link>
+    <pubDate>Sat, 28 Nov 2026 08:59:02 &#43;0800</pubDate>
+    <author>techjourneyman@gmail.com (techjourneyman)</author>
+    <guid>http://localhost:1314/62-weight-of-sand/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/img/posts/62-weight-of-sand-cover.webp" referrerpolicy="no-referrer">
+            </div><p>Daniel Hargrove woke to heat and silence.</p>
+<p>Canvas above him. Sand beneath. The last thing he remembered was a Geneva elevator and a message from the Minister he&rsquo;d been about to answer.</p>
+<p>The charcoal suit was gone. In its place hung a robe the color of dust, a long cloth, worn sandals. No phone. No watch. For eleven years, he could put anyone on earth on the line in ninety seconds. He was chief of staff to men who moved markets and armies.</p>]]></description>
+</item>
+<item>
     <title>The Sandbox</title>
     <link>http://localhost:1314/61-the-sandbox/</link>
     <pubDate>Mon, 23 Nov 2026 09:50:24 &#43;0800</pubDate>
@@ -118,22 +130,6 @@
             </div><p>The fluorescent light overhead hummed with a low, agonizing drone. Between them sat a polished mahogany table, split down the middle by a crisp stack of white legal paper.</p>
 <p>Arthur stared at the black ink of his own signature, still wet on the line marked <em>Petitioner</em>.</p>
 <p>Across from him, Elena sat with her hands clasped tightly in her lap. Her shoulders were tense, framed by the quiet, sterile formality of the lawyer’s office. Twenty years. How had two decades of living, breathing, shared existence boiled down to a man in a charcoal suit pointing a Parker pen at a dotted line?</p>]]></description>
-</item>
-<item>
-    <title>The Tower Where 600 Souls Moved as One</title>
-    <link>http://localhost:1314/51-tower-where-600-souls-moved-as-one/</link>
-    <pubDate>Wed, 30 Sep 2026 10:24:46 &#43;0800</pubDate>
-    <author>techjourneyman@gmail.com (techjourneyman)</author>
-    <guid>http://localhost:1314/51-tower-where-600-souls-moved-as-one/</guid>
-    <description><![CDATA[<div class="featured-image">
-                <img src="/img/posts/51-tower-where-600-souls-moved-as-one-cover.webp" referrerpolicy="no-referrer">
-            </div><p><strong>THE NEW YORK TIMES</strong></p>
-<p><em>ARCHITECTURAL RETROSPECTIVES: GREAT HOUSES OF THE PRE-SYNTHETIC AGE</em></p>
-<p><strong>The Tower Where Six Hundred Souls Moved as One</strong></p>
-<p><em>Visiting Antilia, Mumbai’s 27-story relic from an era when wealth was measured not in processing power, but in human heartbeat.</em></p>
-<p><strong>By Julian Vance-Vargas</strong></p>
-<p><em>Published in The New York Times Global Edition — November 12, 2294</em></p>
-<p>MUMBAI — To step through the reinforced brass thresholds of Antilia in late 2294 is to enter a world operating on principles almost entirely forgotten by modern civilization. In an era where our domestic spaces are self-assembling carbon-lattices maintained by invisible nanite swarms, this 560-foot vertical monolith rising over the basalt ridge of Cumballa Hill strikes the contemporary visitor as both magnificent and deeply alien.</p>]]></description>
 </item>
 </channel>
 </rss>
