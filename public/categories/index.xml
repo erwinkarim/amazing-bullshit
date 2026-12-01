@@ -16,9 +16,23 @@
 			<copyright>erwinkarim. 2026</copyright>
 		
 		
-			<lastBuildDate>Thu, 19 Nov 2026 09:46:56 +0800</lastBuildDate>
+			<lastBuildDate>Sat, 28 Nov 2026 08:59:02 +0800</lastBuildDate>
 		
 			<atom:link href="http://localhost:1314/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Survival</title>
+				<link>http://localhost:1314/categories/survival/</link>
+				<pubDate>Sat, 28 Nov 2026 08:59:02 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/categories/survival/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Simulated World</title>
+				<link>http://localhost:1314/categories/simulated-world/</link>
+				<pubDate>Mon, 23 Nov 2026 09:50:24 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/categories/simulated-world/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Life in the Galactic Empire</title>
 				<link>http://localhost:1314/categories/life-in-the-galactic-empire/</link>

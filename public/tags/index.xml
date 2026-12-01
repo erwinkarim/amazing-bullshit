@@ -16,9 +16,51 @@
 			<copyright>erwinkarim. 2026</copyright>
 		
 		
-			<lastBuildDate>Thu, 19 Nov 2026 09:46:56 +0800</lastBuildDate>
+			<lastBuildDate>Sat, 28 Nov 2026 08:59:02 +0800</lastBuildDate>
 		
 			<atom:link href="http://localhost:1314/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Dazed and Confused</title>
+				<link>http://localhost:1314/tags/dazed-and-confused/</link>
+				<pubDate>Sat, 28 Nov 2026 08:59:02 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/dazed-and-confused/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pride vs Prejudice</title>
+				<link>http://localhost:1314/tags/pride-vs-prejudice/</link>
+				<pubDate>Sat, 28 Nov 2026 08:59:02 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/pride-vs-prejudice/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Survival vs Supremacy</title>
+				<link>http://localhost:1314/tags/survival-vs-supremacy/</link>
+				<pubDate>Sat, 28 Nov 2026 08:59:02 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/survival-vs-supremacy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Simulated World</title>
+				<link>http://localhost:1314/tags/simulated-world/</link>
+				<pubDate>Mon, 23 Nov 2026 09:50:24 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/simulated-world/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Simulation Within a Simulation</title>
+				<link>http://localhost:1314/tags/simulation-within-a-simulation/</link>
+				<pubDate>Mon, 23 Nov 2026 09:50:24 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/simulation-within-a-simulation/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>The Matrix</title>
+				<link>http://localhost:1314/tags/the-matrix/</link>
+				<pubDate>Mon, 23 Nov 2026 09:50:24 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/the-matrix/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Fish Out of the Bowl</title>
 				<link>http://localhost:1314/tags/fish-out-of-the-bowl/</link>

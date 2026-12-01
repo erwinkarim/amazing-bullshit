@@ -4,9 +4,19 @@
         <link>http://localhost:1314/</link>
         <description>2 minutes of bullshit. 2 minutes of your life wasted. 1 new content everyday.</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>techjourneyman@gmail.com (techjourneyman)</managingEditor>
-            <webMaster>techjourneyman@gmail.com (techjourneyman)</webMaster><copyright>erwinkarim. 2026</copyright><lastBuildDate>Sat, 28 Nov 2026 08:59:02 &#43;0800</lastBuildDate>
+            <webMaster>techjourneyman@gmail.com (techjourneyman)</webMaster><copyright>erwinkarim. 2026</copyright><lastBuildDate>Tue, 01 Dec 2026 08:19:03 &#43;0800</lastBuildDate>
             <atom:link href="http://localhost:1314/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>Trench Encounter</title>
+    <link>http://localhost:1314/63-trench-encounter/</link>
+    <pubDate>Tue, 01 Dec 2026 08:19:03 &#43;0800</pubDate>
+    <author>techjourneyman@gmail.com (techjourneyman)</author>
+    <guid>http://localhost:1314/63-trench-encounter/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/img/posts/63-trench-encounter-cover.webp" referrerpolicy="no-referrer">
+            </div><p>The rain had not stopped for four days, and the earth of the Somme had turned into a grey paste that swallowed boots and rotted wool from the hem up. In the third-line trench, somewhere east of Bapaume, <em>Gefreiter</em> Lukas Brenner sat on an overturned ammunition crate, scraping cold tallow from a tin with a dull bayonet. Around him, the company was silent in the way only half-starved men can be—too tired to play cards, too damp to sleep, listening to the distant, irregular <em>crump</em> of British harassment fire miles away. It was November 1916, the quiet rot between offensives, and the rumour going down the line was that the rations tomorrow would be turnip bread again.</p>]]></description>
+</item>
+<item>
     <title>The Weight of Sand</title>
     <link>http://localhost:1314/62-weight-of-sand/</link>
     <pubDate>Sat, 28 Nov 2026 08:59:02 &#43;0800</pubDate>
@@ -118,18 +128,6 @@
             </div><p>For thirty-four years, Dr. Julian Ross lived in the gray glow of vacuum tubes, particle counters, and laser arrays. His colleagues dismissed him as a ghost haunting the sub-basement of the university physics building, but Julian knew the truth: spatial displacement was possible.</p>
 <p>And on a cold rainy Tuesday at 3:14 AM, he proved it.</p>
 <p>The primary test was simple: send a silver pocket watch across a ten-meter void between two containment rings. Julian initiated the sequence, the air hummed with ozone, and the watch vanished. But it didn’t appear on the receiving pad ten meters away. Instead, it clattered onto his desk—right next to a mug of coffee he had finished two hours earlier.</p>]]></description>
-</item>
-<item>
-    <title>Twenty Years in Four Minutes</title>
-    <link>http://localhost:1314/52-twenty-years-in-four-minutes/</link>
-    <pubDate>Tue, 06 Oct 2026 10:25:54 &#43;0800</pubDate>
-    <author>techjourneyman@gmail.com (techjourneyman)</author>
-    <guid>http://localhost:1314/52-twenty-years-in-four-minutes/</guid>
-    <description><![CDATA[<div class="featured-image">
-                <img src="/img/posts/52-twenty-years-in-four-minutes-cover.webp" referrerpolicy="no-referrer">
-            </div><p>The fluorescent light overhead hummed with a low, agonizing drone. Between them sat a polished mahogany table, split down the middle by a crisp stack of white legal paper.</p>
-<p>Arthur stared at the black ink of his own signature, still wet on the line marked <em>Petitioner</em>.</p>
-<p>Across from him, Elena sat with her hands clasped tightly in her lap. Her shoulders were tense, framed by the quiet, sterile formality of the lawyer’s office. Twenty years. How had two decades of living, breathing, shared existence boiled down to a man in a charcoal suit pointing a Parker pen at a dotted line?</p>]]></description>
 </item>
 </channel>
 </rss>
