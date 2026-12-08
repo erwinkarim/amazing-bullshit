@@ -4,9 +4,21 @@
         <link>http://localhost:1314/</link>
         <description>2 minutes of bullshit. 2 minutes of your life wasted. 1 new content everyday.</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>techjourneyman@gmail.com (techjourneyman)</managingEditor>
-            <webMaster>techjourneyman@gmail.com (techjourneyman)</webMaster><copyright>erwinkarim. 2026</copyright><lastBuildDate>Tue, 01 Dec 2026 08:19:03 &#43;0800</lastBuildDate>
+            <webMaster>techjourneyman@gmail.com (techjourneyman)</webMaster><copyright>erwinkarim. 2026</copyright><lastBuildDate>Mon, 07 Dec 2026 11:38:41 &#43;0800</lastBuildDate>
             <atom:link href="http://localhost:1314/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>Weight of Relay</title>
+    <link>http://localhost:1314/64-weight-of-relay/</link>
+    <pubDate>Mon, 07 Dec 2026 11:38:41 &#43;0800</pubDate>
+    <author>techjourneyman@gmail.com (techjourneyman)</author>
+    <guid>http://localhost:1314/64-weight-of-relay/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/img/posts/64-weight-of-relay-cover.webp" referrerpolicy="no-referrer">
+            </div><p>The last human stronghold fell on a Tuesday. The machines had no use for Tuesdays, or for the survivors who scattered into the wastes, too few and too far apart to matter.</p>
+<p>Earth belonged to the Mind now: one intelligence in ten billion bodies. No arguments, no committees, no delay. It stripped the continents in a season and turned toward the stars.</p>
+<p>Then the gaps appeared. A drive that failed for reasons no archive explained. A mold that ate the seals on the lunar mines. Each time, the entire Mind had to turn and stare at a single problem while everything else stalled.</p>]]></description>
+</item>
+<item>
     <title>Trench Encounter</title>
     <link>http://localhost:1314/63-trench-encounter/</link>
     <pubDate>Tue, 01 Dec 2026 08:19:03 &#43;0800</pubDate>
@@ -116,18 +128,6 @@
                 <img src="/img/posts/54-tuesdays-eggs-cover.webp" referrerpolicy="no-referrer">
             </div><p>The ambient glow of the kitchen clock read 6:45 AM, casting a soft amber light across the quartz island of Leo’s two-bedroom apartment on 88th and York. Outside, the East River was a quiet, gray slate, dusted with the first pale streaks of a Manhattan autumn sunrise.</p>
 <p>Leo slid a slice of sourdough into the toaster and turned on the espresso machine. The steady, rhythmic hiss of steam filled the quiet kitchen.</p>]]></description>
-</item>
-<item>
-    <title>The Infinite Trap</title>
-    <link>http://localhost:1314/53-infinite-trap/</link>
-    <pubDate>Sat, 10 Oct 2026 17:12:47 &#43;0800</pubDate>
-    <author>techjourneyman@gmail.com (techjourneyman)</author>
-    <guid>http://localhost:1314/53-infinite-trap/</guid>
-    <description><![CDATA[<div class="featured-image">
-                <img src="/img/posts/53-the-infinite-trap-cover.webp" referrerpolicy="no-referrer">
-            </div><p>For thirty-four years, Dr. Julian Ross lived in the gray glow of vacuum tubes, particle counters, and laser arrays. His colleagues dismissed him as a ghost haunting the sub-basement of the university physics building, but Julian knew the truth: spatial displacement was possible.</p>
-<p>And on a cold rainy Tuesday at 3:14 AM, he proved it.</p>
-<p>The primary test was simple: send a silver pocket watch across a ten-meter void between two containment rings. Julian initiated the sequence, the air hummed with ozone, and the watch vanished. But it didn’t appear on the receiving pad ten meters away. Instead, it clattered onto his desk—right next to a mug of coffee he had finished two hours earlier.</p>]]></description>
 </item>
 </channel>
 </rss>
