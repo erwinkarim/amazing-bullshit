@@ -16,9 +16,44 @@
 			<copyright>erwinkarim. 2026</copyright>
 		
 		
-			<lastBuildDate>Sat, 28 Nov 2026 08:59:02 +0800</lastBuildDate>
+			<lastBuildDate>Mon, 07 Dec 2026 11:38:41 +0800</lastBuildDate>
 		
 			<atom:link href="http://localhost:1314/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Circle of Life</title>
+				<link>http://localhost:1314/tags/circle-of-life/</link>
+				<pubDate>Mon, 07 Dec 2026 11:38:41 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/circle-of-life/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Robot Story</title>
+				<link>http://localhost:1314/tags/robot-story/</link>
+				<pubDate>Mon, 07 Dec 2026 11:38:41 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/robot-story/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Care Package</title>
+				<link>http://localhost:1314/tags/care-package/</link>
+				<pubDate>Tue, 01 Dec 2026 08:19:03 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/care-package/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Unexpected Encounter</title>
+				<link>http://localhost:1314/tags/unexpected-encounter/</link>
+				<pubDate>Tue, 01 Dec 2026 08:19:03 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/unexpected-encounter/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>War Stories</title>
+				<link>http://localhost:1314/tags/war-stories/</link>
+				<pubDate>Tue, 01 Dec 2026 08:19:03 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
+				<guid>http://localhost:1314/tags/war-stories/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Dazed and Confused</title>
 				<link>http://localhost:1314/tags/dazed-and-confused/</link>
@@ -580,7 +615,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>What If</title>
+				<title>What-If</title>
 				<link>http://localhost:1314/tags/what-if/</link>
 				<pubDate>Mon, 24 Aug 2026 10:50:35 +0800</pubDate><author>techjourneyman@gmail.com (techjourneyman)</author>
 				<guid>http://localhost:1314/tags/what-if/</guid>

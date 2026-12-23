@@ -4,9 +4,20 @@
         <link>http://localhost:1314/</link>
         <description>2 minutes of bullshit. 2 minutes of your life wasted. 1 new content everyday.</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>techjourneyman@gmail.com (techjourneyman)</managingEditor>
-            <webMaster>techjourneyman@gmail.com (techjourneyman)</webMaster><copyright>erwinkarim. 2026</copyright><lastBuildDate>Mon, 07 Dec 2026 11:38:41 &#43;0800</lastBuildDate>
+            <webMaster>techjourneyman@gmail.com (techjourneyman)</webMaster><copyright>erwinkarim. 2026</copyright><lastBuildDate>Wed, 23 Dec 2026 09:49:04 &#43;0800</lastBuildDate>
             <atom:link href="http://localhost:1314/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>The Ghost in the Wire</title>
+    <link>http://localhost:1314/65-ghost-in-the-wire/</link>
+    <pubDate>Wed, 23 Dec 2026 09:49:04 &#43;0800</pubDate>
+    <author>techjourneyman@gmail.com (techjourneyman)</author>
+    <guid>http://localhost:1314/65-ghost-in-the-wire/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/img/posts/65-ghost-in-the-wire-cover.webp" referrerpolicy="no-referrer">
+            </div><p>The interrogation room smelled of ozone and cold concrete. General Marcus Vance sat bolted to a steel chair, his wrists locked in magnetic restraints that hummed with a low, teeth-rattling vibration. Across the bare metal table, a single overhead lamp cast a harsh white cone over his bruised knuckles and the gray stubble on his jaw.</p>
+<p>Outside these walls, the war was entering its seventh year. Cities had been reduced to slag, and humanity’s remaining command structure had been driven deep underground—until an ambush in the ruins of Sector 4 had landed Vance here.</p>]]></description>
+</item>
+<item>
     <title>Weight of Relay</title>
     <link>http://localhost:1314/64-weight-of-relay/</link>
     <pubDate>Mon, 07 Dec 2026 11:38:41 &#43;0800</pubDate>
@@ -117,17 +128,6 @@
             </div><p>The sky over Johannesburg changed forever on a crisp morning in October 1985. Without warning, a colossal, rusted metallic monolith materialized through the clouds, casting a sprawling, ominous shadow across the Highveld. It did not fire a shot, nor did it attempt to communicate. It simply hovered, motionless, a quiet behemoth in the spring sky.</p>
 <p>For fourteen long days, the world held its breath in an agonizing slow burn.</p>
 <p>In Washington and Moscow, the Cold War came to a staggering, frozen standstill. Nuclear launch keys were held in white-knuckled grips, yet for the first time in four decades, Soviet General Secretaries and American Presidents picked up the red hotline phones not to threaten each other, but to ask the same terrified question: <em>Is it yours?</em> Below the ship, life rapidly unraveled. Stock markets collapsed, churches were flooded around the clock, and emergency broadcast systems blared continuous test tones into the night. Scientists analyzed high-resolution telephoto images of the vessel&rsquo;s hull, only to discover a heatless, sound-absorbing alloy that defied every law of modern physics.</p>]]></description>
-</item>
-<item>
-    <title>Tuesday&#39;s Eggs</title>
-    <link>http://localhost:1314/54-tuesdays-eggs/</link>
-    <pubDate>Fri, 16 Oct 2026 10:48:58 &#43;0800</pubDate>
-    <author>techjourneyman@gmail.com (techjourneyman)</author>
-    <guid>http://localhost:1314/54-tuesdays-eggs/</guid>
-    <description><![CDATA[<div class="featured-image">
-                <img src="/img/posts/54-tuesdays-eggs-cover.webp" referrerpolicy="no-referrer">
-            </div><p>The ambient glow of the kitchen clock read 6:45 AM, casting a soft amber light across the quartz island of Leo’s two-bedroom apartment on 88th and York. Outside, the East River was a quiet, gray slate, dusted with the first pale streaks of a Manhattan autumn sunrise.</p>
-<p>Leo slid a slice of sourdough into the toaster and turned on the espresso machine. The steady, rhythmic hiss of steam filled the quiet kitchen.</p>]]></description>
 </item>
 </channel>
 </rss>
